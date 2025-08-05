@@ -54,7 +54,6 @@ body {
     gap: 12px;
     justify-content: flex-end;
     flex: 1 1 auto;
-    
 }
 
 /* Buttons */
@@ -163,10 +162,43 @@ body {
     margin-top: 40px;
 }
 
+/* Mensaje de bienvenida */
 .welcome-message {
     font-size: 20px;
     color: #5e5e60;
     margin-right: auto; /* Alinea el mensaje a la izquierda dentro del contenedor */
     font-weight: 700;
     margin-top: 40px;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .user-actions,
+    .auth-buttons {
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .btn {
+        width: 100%; /* Los botones ocupan todo el ancho en pantallas pequeñas */
+    }
+
+    .apps-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+
+    .app-title {
+        font-size: 24px;
+    }
+
+    .welcome-message {
+        font-size: 16px;
+        text-align: center;
+    }
 }
