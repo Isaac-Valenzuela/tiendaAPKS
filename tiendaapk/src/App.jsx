@@ -37,7 +37,7 @@ function App() {
     <div className="app-container">
       <header className="header">
         <div className="header-content">
-          <h1 className="app-title">Tienda de APKs</h1>
+          <h1 className="app-title">Tienda APKS AndeTech</h1>
           {user ? (
             <div className="user-actions">
               <span className="welcome-message">Bienvenido, {user.email}</span>
