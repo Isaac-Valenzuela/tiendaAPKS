@@ -1,0 +1,128 @@
+/* Contenedor principal */
+.app-details-container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Título */
+.app-details-container h1 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1d1d1f;
+    margin-bottom: 20px;
+}
+
+/* Icono de la aplicación */
+.app-icon-large {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+}
+
+/* Texto descriptivo */
+.app-details-container p {
+    font-size: 16px;
+    color: #6e6e73;
+    margin: 10px 0;
+    text-align: left;
+}
+
+.app-details-container p strong {
+    color: #1d1d1f;
+}
+
+/* Capturas de pantalla */
+.screenshots {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.screenshots h3 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1d1d1f;
+    margin-bottom: 10px;
+}
+
+.screenshot {
+    width: 100%;
+    max-width: 300px;
+    margin: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+}
+
+/* Botón primario */
+.btn-primary {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #0071e3;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #005bb5;
+}
+
+/* Botón secundario */
+.btn-secondary {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #e0e0e0;
+    color: #333;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background-color: #c7c7c7;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+    .app-details-container {
+        padding: 15px;
+    }
+
+    .app-icon-large {
+        width: 120px;
+        height: 120px;
+    }
+
+    .screenshots {
+        text-align: center;
+    }
+
+    .screenshot {
+        max-width: 100%;
+        margin: 10px auto;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+        padding: 12px;
+        font-size: 14px;
+    }
+}

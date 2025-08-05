@@ -1,0 +1,172 @@
+/* General */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f7;
+    color: #1d1d1f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.app-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 24px;
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 16px;
+    margin-bottom: 24px;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.app-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1d1d1f;
+    margin: 0 auto;
+    text-align: center;
+    flex: 1 1 100%;
+}
+
+/* Align buttons to the right */
+.user-actions,
+.auth-buttons {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    flex: 1 1 auto;
+    
+}
+
+/* Buttons */
+
+/* Botón base */
+.btn {
+    min-width: 140px;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    text-align: center;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: none;
+    outline: none;
+    white-space: nowrap;
+}
+
+/* Botón primario */
+.btn-primary {
+    background-color: #0071e3;
+    color: #fff;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #005bb5;
+}
+
+/* Botón secundario */
+.btn-secondary {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+    background-color: #c7c7c7;
+}
+
+/* Main Content */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.apps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    width: 100%;
+}
+
+.app-card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    padding: 24px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.app-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.app-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.app-name {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1d1d1f;
+}
+
+.app-description {
+    font-size: 15px;
+    color: #6e6e73;
+    margin: 10px 0;
+}
+
+.app-email {
+    font-size: 13px;
+    color: #6e6e73;
+    margin-bottom: 10px;
+}
+
+.no-apps-message {
+    text-align: center;
+    font-size: 16px;
+    color: #6e6e73;
+    margin-top: 40px;
+}
+
+.welcome-message {
+    font-size: 20px;
+    color: #5e5e60;
+    margin-right: auto; /* Alinea el mensaje a la izquierda dentro del contenedor */
+    font-weight: 700;
+    margin-top: 40px;
+}
